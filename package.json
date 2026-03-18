@@ -1,0 +1,39 @@
+{
+  "name": "fmcsa-census-parser",
+  "version": "1.0.0",
+  "description": "Parse and download FMCSA Motor Carrier Census pipe-delimited files into clean JSON. Supports Census, SMS, Inspections, and Crash datasets.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "example": "tsx src/example.ts"
+  },
+  "keywords": [
+    "fmcsa",
+    "dot",
+    "usdot",
+    "trucking",
+    "carrier",
+    "motor-carrier",
+    "census",
+    "safety",
+    "transportation",
+    "freight",
+    "compliance",
+    "pipe-delimited",
+    "parser"
+  ],
+  "author": "CarrierOwl <contact@carrierowl.com> (https://carrierowl.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/carrierowl/fmcsa-census-parser"
+  },
+  "homepage": "https://carrierowl.com",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
